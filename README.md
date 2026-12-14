@@ -1,6 +1,6 @@
 # Beyblade 2002 Team Battle: Tyson Version, English Translation + QoL (v1.0)
 
-An unofficial English fan translation of **Bakuten Shoot Beyblade 2002 - Gekisen! Team Battle!! Seiryuu no Shou - Takao Hen** (Game Boy Advance, Japan, Hudson Soft / Broccoli, 2002), also known as the "Tyson version".
+An unofficial English fan improvement hack of **Bakuten Shoot Beyblade 2002 - Gekisen! Team Battle!! Seiryuu no Shou - Takao Hen** (Game Boy Advance, Japan, Hudson Soft / Broccoli, 2002), also known as the "Tyson version".
 
 The patch translates the whole game into English, uses the English dub names, and adds a set of quality-of-life features. Most of them show you information the game already tracks but never displays: real HP and MP numbers, recruit conditions, hidden signature-Bey and element bonuses, and what every stat actually does. Game rules are unchanged unless you turn something on in the new Settings menu.
 

@@ -1,8 +1,10 @@
-# Beyblade 2002 Team Battle: Tyson Version, English Translation + QoL (v1.0)
+# Beyblade 2002 Team Battle: Ultimate Bladers (v1.1)
 
-An unofficial English fan improvement hack of **Bakuten Shoot Beyblade 2002 - Gekisen! Team Battle!! Seiryuu no Shou - Takao Hen** (Game Boy Advance, Japan, Hudson Soft / Broccoli, 2002), also known as the "Tyson version".
+An unofficial English fan translation of **Bakuten Shoot Beyblade 2002 - Gekisen! Team Battle!! Seiryuu no Shou - Takao Hen** (Game Boy Advance, Japan, Hudson Soft / Broccoli, 2002), also known as the "Tyson version". The title screen now reads "TEAM BATTLE!! ULTIMATE BLADERS".
 
 The patch translates the whole game into English, uses the English dub names, and adds a set of quality-of-life features. Most of them show you information the game already tracks but never displays: real HP and MP numbers, recruit conditions, hidden signature-Bey and element bonuses, and what every stat actually does. Game rules are unchanged unless you turn something on in the new Settings menu.
+
+Version 1.1 adds a post-game: a set of 171 Ultimate parts plus the Ult. Shooter launcher, and the BBA Tournament, an 8-round challenge against Level 99 Bladers with Ultimate Beys. It opens after you win the Ultimate tournament. See `CHANGELOG.md` for what changed since v1.0.
 
 ## Contents
 
@@ -16,6 +18,8 @@ The patch translates the whole game into English, uses the English dub names, an
 - [Customize](#customize)
 - [Bey Guide](#bey-guide)
 - [Recruiting](#recruiting)
+- [Ultimate parts (v1.1)](#ultimate-parts-v11)
+- [BBA Tournament (v1.1)](#bba-tournament-v11)
 - [Fixes](#fixes)
 - [Known issues](#known-issues)
 - [Credits](#credits)
@@ -34,23 +38,23 @@ Apply the patch to the unmodified Japanese ROM:
 | MD5 | `a3add916e37dc978a45853703d67d48d` |
 | SHA-1 | `30ad2535db0319af509812e67467924164ab640f` |
 
-It does not work on the Daichi Hen (Kouryuu no Shou) version, on an already patched ROM, or on a trimmed or headered dump.
+It does not work on the Daichi Hen (Kouryuu no Shou) version, on an already patched ROM (including a v1.0 patched ROM), or on a trimmed or headered dump.
 
 The patched ROM is expanded on purpose to hold the English text and the new code:
 
 | | |
 |---|---|
 | Size | 16,777,216 bytes (16 MB) |
-| CRC32 | `57601078` |
-| MD5 | `f7825f91bf8ac69f8a135e377dce52c5` |
-| SHA-1 | `284c8c84df1c8c005edf9f7dfc7c1e399165fc9f` |
+| CRC32 | `349987E0` |
+| MD5 | `d3c2eb0018cfa43276212ff15dca108c` |
+| SHA-1 | `12017b69c9e93d765c1d086f3e3a8aa50217967d` |
 
 ## How to patch
 
 | File | Use |
 |---|---|
-| `Beyblade2002_TakaoHen_EN_v1.0.bps` | Recommended. The patcher checks that you picked the right ROM. |
-| `Beyblade2002_TakaoHen_EN_v1.0.ips` | Same result, for patchers without BPS support. |
+| `Beyblade2002_TakaoHen_EN_v1.1.bps` | Recommended. The patcher checks that you picked the right ROM. |
+| `Beyblade2002_TakaoHen_EN_v1.1.ips` | Same result, for patchers without BPS support. |
 
 **In a web browser (any computer):**
 
@@ -65,7 +69,7 @@ Keep a backup of the original ROM. Tested in mGBA and OpenEmu (mGBA core).
 
 ## Saves
 
-Start a New Game. Saves from earlier test builds of this patch keep working (keep the `.sav` next to the `.gba`, with the same name). Saves from the Japanese ROM or from other translation patches may not work. Don't load a mid-battle savestate made with a different version.
+Start a New Game, or keep playing your v1.0 save: v1.0 saves work in v1.1. Saves from earlier test builds of this patch keep working (keep the `.sav` next to the `.gba`, with the same name). Saves from the Japanese ROM or from other translation patches may not work. Don't load a mid-battle savestate made with a different version.
 
 ## Translation
 
@@ -78,14 +82,14 @@ Start a New Game. Saves from earlier test builds of this patch keep working (kee
 
 ## New Settings menu
 
-The title screen's GAMECUBE LINK entry is replaced by **SETTINGS**. Your choices are saved with your game. In the menu, A saves and closes, and B closes without saving. The help lines at the bottom explain each option.
+The title screen's GAMECUBE LINK entry is replaced by **SETTINGS**. Every option starts at Default (normal game rules), except HP/MP Info, which starts at HP% & MP%. Your choices are saved with your game. In the menu, A saves and closes, and B closes without saving. The help lines at the bottom explain each option.
 
 | Option | Choices | What it does |
 |---|---|---|
 | EXP Boost | Default, 2X, 3X, 4X | Multiplies the EXP won in battles. |
 | Player HP | Default, 2X, 3X, 4X | Multiplies your Bladers' max HP in battle. |
 | Enemy HP | Default, 2X, 3X, 4X | Multiplies rival Bladers' max HP in battle. |
-| HP/MP Info | Default, HP% & MP%, HP + HP% & MP% | Default keeps the original smooth bars. The others show numbers in the bars (see [Battle](#battle)). |
+| HP/MP Info | Off, **HP% & MP%** (default), HP + HP% & MP% | Numbers in the battle bars (see [Battle](#battle)). Off keeps the original smooth bars. |
 | Launch Assist | Off, On | Every launcher's launch gauge moves at the slowest speed. |
 | New Parts | Off, On | Battle prizes are parts you have never obtained, picked from the battle's normal rank range. Once you own all of them, prizes are random again. |
 | Rewards | Default, 2X, 3X, 4X | Each battle win gives that many prize parts. The extra ones show as "Bonus:" pages after the first prize. Works together with New Parts. |
@@ -94,7 +98,7 @@ The title screen's GAMECUBE LINK entry is replaced by **SETTINGS**. Your choices
 
 ## Battle
 
-- With HP/MP Info turned on, the HP and MP bars show numbers: the HP and MP percentage, or the current HP plus its percentage. A full bar reads MX. Your numbers sit at the left end of the bars, the opponent's at the right end. The numbers are part of the bars themselves, so special moves, counters and cut-ins can't garble them. The bars then move in 2px or 4px steps to make room for the digits. This only changes the picture: HP, MP and the battle rules are unchanged.
+- The HP and MP bars show the HP and MP percentage (or, in Settings, the current HP plus its percentage, or Off for the original bars). A full bar reads MX. Your numbers sit at the left end of the bars, the opponent's at the right end. The numbers are part of the bars themselves, so special moves, counters and cut-ins can't garble them. The bars then move in 2px or 4px steps to make room for the digits. This only changes the picture: HP, MP and the battle rules are unchanged.
 
 ## After a battle
 
@@ -129,6 +133,29 @@ Press Left/Right past the part categories to reach five new categories. Each one
 - Press **SELECT** on Team selection to filter the list: All, Joined or Not yet.
 - **Enemy team screens.** In Enemy Status, press **SELECT** to see that Blader's recruit status (recruited, or what is still needed). **L/R** switches to the previous or next Blader of the team.
 
+## Ultimate parts (v1.1)
+
+171 new parts and one new launcher, for after the story. Every Ultimate part comes in gold (no element) and 8 element colours: red and pink (Fire), blue and light blue (Water), green and purple (Earth), white and yellow (Air).
+
+| Type | Parts | Codes |
+|---|---|---|
+| Attack Ring | UltEdge, 9 colours | UA01–UA09 |
+| Weight Disk | UltZau SM (weight 70) and UltZau NM (weight 30), 9 colours each | UW01–UW18 |
+| Spin Gear | SP L/R, DF L/R, TC R, DC R, SM L/R, NM L/R, 9 colours each | UG01–UG90 |
+| Blade Base | Base, CHG, SP, DF, SM, NM, 9 colours each | UB01–UB54 |
+| Launcher | Ult. Shooter (gold, Shot/Pow/Sync +99, Ult. Max launch gauge) | UL01 |
+
+- A Bey built entirely from Ultimate parts has exactly 999 Stamina, Attack, Defense, Speed and Search.
+- Ultimate gears fit only Ultimate bases, with the original game's gimmick rules: Base takes SP/DF/SM gears, CHG takes TC/DC, SP takes SM/NM, DF takes SP, SM takes SP/SM/NM and NM takes SM/NM.
+- After you win the Ultimate tournament, each battle prize (including Rewards bonus prizes) has a 30% chance to be a random Ultimate part. The first one is always the Ult. Shooter.
+- Every Ultimate part has its own Bey Guide entry with picture and description. Lists put no-gimmick parts first, then SP, DF, TC, DC, SM, NM. Ultimate parts you don't own yet stay hidden in the Bey Guide.
+
+## BBA Tournament (v1.1)
+
+- After you win the Ultimate tournament, the BBA building in Akebono offers **Team Battle** (the normal BBA battle) or **Tournament**.
+- 8 rounds: the seven other teams in a random order, then the BBA in the FINAL. Every opponent is Level 99 with two full Ultimate Beys in their element's colours, and their MP is hidden as in the Ultimate tournament. Bladers on your team are replaced by the Excite Four, Kennosuke or other free Bladers.
+- Each win gives +1 of every part and launcher, all marked NEW (up to the game's maximum of 9). Your first win rolls the credits with a thank-you message at the end.
+
 ## Fixes
 
 - Fixed several freezes and graphics glitches caused by the longer English text: overflowing text buffers, the graphics copy queue at the start of a battle, and Parts Setup part names.
@@ -144,6 +171,7 @@ Press Left/Right past the part categories to reach five new categories. Each one
 - The team name "Borg" stays in a few small boxes, while dialogue says "Demolition Boys".
 - The MARIAH and KEVIN name plates use a smaller font to fit their 4-tile plates.
 - With Dub Names off, a few Bey Guide picture captions and launcher names still use the dub names.
+- After a BBA Tournament win, the reward also gives the enemy-only attack rings the original game kept on rival Beys. They show in the Bey Guide as entries with repeated names and the description "No data needed".
 - Internal debug text, password tables and copyright lines are left as they were.
 - Only the Takao Hen (Tyson) version is supported.
 

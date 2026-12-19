@@ -69,7 +69,7 @@ Keep a backup of the original ROM. Tested in mGBA and OpenEmu (mGBA core).
 
 ## Saves
 
-Start a New Game, or keep playing your v1.0 save: v1.0 saves work in v1.1. Saves from earlier test builds of this patch keep working (keep the `.sav` next to the `.gba`, with the same name). Saves from the Japanese ROM or from other translation patches may not work. Don't load a mid-battle savestate made with a different version.
+Start a New Game, or keep playing your v1.0 save: v1.0 saves work in v1.1. Saves from earlier test builds of this patch keep working (keep the `.sav` next to the `.gba`, with the same name). Saves from the Japanese ROM or from other translation patches may not work. Don't load a mid-battle savestate made with a different version. Saves from your v1.1 may not work properly on v1.0, this is due to new parts on v1.1 that were not introduced on v1.0
 
 ## Translation
 

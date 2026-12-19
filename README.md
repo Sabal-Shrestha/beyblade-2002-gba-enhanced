@@ -181,7 +181,6 @@ Please report problems with a screenshot and what you were doing.
 
 - **Sabal Shrestha (PrimeIsCrime):** project lead, design, testing and release.
 - **manudv:** the English v0.9 beta patch for this game. This patch uses its redrawn graphics (title screen, labels, banners, help bars), its tutorial text, its part, Bey and team names and its screen layouts, with permission. Many thanks.
-- **Cozette font** by Samhain and contributors (https://github.com/the-moonwitch/Cozette), MIT License. See `COZETTE-LICENSE.txt`.
 - **Claude (Anthropic):** ROM analysis, tools, code, translation and graphics, under the direction of the project lead.
 - **Original game:** Hudson Soft and Broccoli.
 
